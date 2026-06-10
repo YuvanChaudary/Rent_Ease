@@ -1,0 +1,145 @@
+{
+  "users": [
+    {
+      "id": "user-r456w2nnx",
+      "name": "RentEase Admin",
+      "email": "admin@rentease.com",
+      "passwordHash": "$2b$10$o1GyfQeU26SJDBFKQ4kNk.YUaHG3BMzJ6ji39ZMPtxAHBhRuTv/d2",
+      "phone": "+1 (555) 0199",
+      "address": "RentEase Headquarters, San Francisco, CA",
+      "role": "admin",
+      "isBlocked": false,
+      "createdAt": "2026-06-10T01:19:49.505Z"
+    },
+    {
+      "id": "user-toj4tve6e",
+      "name": "Demo Customer",
+      "email": "customer@rentease.com",
+      "passwordHash": "$2b$10$o1GyfQeU26SJDBFKQ4kNk.YUaHG3BMzJ6ji39ZMPtxAHBhRuTv/d2",
+      "phone": "+1 (555) 0122",
+      "address": "456 Sunshine Blvd, Apt 4B, Los Angeles, CA",
+      "role": "user",
+      "isBlocked": false,
+      "createdAt": "2026-06-10T01:19:49.506Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-1",
+      "name": "Emperor L-Shaped Sectional Sofa",
+      "description": "Ultra-comfortable, modular, premium grey fabric sectional perfect for modern living rooms. Easy-to-clean stain-resistant tech fabric with plush memory foam core support.",
+      "category": "Furniture",
+      "monthlyRent": 49,
+      "securityDeposit": 150,
+      "tenureOptions": [
+        3,
+        6,
+        12,
+        24
+      ],
+      "quantity": 12,
+      "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&q=80&w=800",
+      "available": true,
+      "createdAt": "2026-06-10T01:19:49.067Z"
+    },
+    {
+      "id": "prod-2",
+      "name": "ErgoComfort Orthopedic Task Chair",
+      "description": "Premium ergonomic corporate desk chair with 3D lumbar support adjustability, dynamic mesh breathing back, and synchronization seat tilting.",
+      "category": "Furniture",
+      "monthlyRent": 15,
+      "securityDeposit": 50,
+      "tenureOptions": [
+        3,
+        6,
+        12
+      ],
+      "quantity": 25,
+      "image": "https://images.unsplash.com/photo-1505797149-43b0069ec26b?auto=format&fit=crop&q=80&w=800",
+      "available": true,
+      "createdAt": "2026-06-10T01:19:49.067Z"
+    },
+    {
+      "id": "prod-3",
+      "name": "Signature Solid Oak Dining Table",
+      "description": "Handcrafted natural oak dining table with four minimalist cushioned chairs. Refined sleek oil finish showcasing authentic premium wood grains.",
+      "category": "Furniture",
+      "monthlyRent": 35,
+      "securityDeposit": 100,
+      "tenureOptions": [
+        6,
+        12,
+        18
+      ],
+      "quantity": 8,
+      "image": "https://images.unsplash.com/photo-1577140917170-285929fb55b7?auto=format&fit=crop&q=80&w=800",
+      "available": true,
+      "createdAt": "2026-06-10T01:19:49.067Z"
+    },
+    {
+      "id": "prod-4",
+      "name": "HydroFresh Inverter Double-Door Fridge",
+      "description": "350L smart twin eco-inverter cooling double-door refrigerator. Low power consumption, super silent, with adjustable toughened glass organizer racks.",
+      "category": "Appliances",
+      "monthlyRent": 39,
+      "securityDeposit": 120,
+      "tenureOptions": [
+        3,
+        6,
+        12,
+        18
+      ],
+      "quantity": 15,
+      "image": "https://images.unsplash.com/photo-1549046467-f13155ca6025?auto=format&fit=crop&q=80&w=800",
+      "available": true,
+      "createdAt": "2026-06-10T01:19:49.067Z"
+    },
+    {
+      "id": "prod-5",
+      "name": "Cyclone Steam Smart Front-Load Washer",
+      "description": "8kg high-efficiency smart front-load washing machine featuring sanitizing steam-allergy guard cycle and deep express speed wash controller.",
+      "category": "Appliances",
+      "monthlyRent": 29,
+      "securityDeposit": 90,
+      "tenureOptions": [
+        3,
+        6,
+        12,
+        24
+      ],
+      "quantity": 10,
+      "image": "https://images.unsplash.com/photo-1582730147234-5264b66dfdfc?auto=format&fit=crop&q=80&w=800",
+      "available": true,
+      "createdAt": "2026-06-10T01:19:49.067Z"
+    },
+    {
+      "id": "prod-6",
+      "name": "CineMax 4K Ultra-Short Throw Projector",
+      "description": "2500 ANSI Lumens, 4K high fidelity intelligent projection system with integrated Harmon Kardon atmospheric theater soundbars.",
+      "category": "Appliances",
+      "monthlyRent": 55,
+      "securityDeposit": 200,
+      "tenureOptions": [
+        3,
+        6,
+        12
+      ],
+      "quantity": 6,
+      "image": "https://images.unsplash.com/photo-1535016120720-40c646be5580?auto=format&fit=crop&q=80&w=800",
+      "available": true,
+      "createdAt": "2026-06-10T01:19:49.067Z"
+    }
+  ],
+  "rentals": [],
+  "maintenance": [],
+  "carts": [
+    {
+      "userId": "user-r456w2nnx",
+      "items": []
+    },
+    {
+      "userId": "user-toj4tve6e",
+      "items": []
+    }
+  ]
+}

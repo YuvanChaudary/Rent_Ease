@@ -1,0 +1,32 @@
+# Rent Ease Unified Mentor - Step-by-Step Run Commands
+
+Here is the complete sequence of commands to run the project successfully on your Windows machine.
+
+## Option 1: Running in Development Mode (Recommended for testing/coding)
+This mode starts the development server, which enables "Hot Module Replacement" (your changes will reflect immediately without restarting).
+
+1. Install all required dependencies (bypasses PowerShell script restriction):
+   cmd.exe /c npm install
+
+2. Start the development server:
+   npm run dev
+
+3. Open your browser and go to:
+   http://localhost:3000
+
+--------------------------------------------------
+
+## Option 2: Running in Production Mode
+This mode compiles the application and runs it exactly as it would on a live server.
+
+1. Install all required dependencies (if you haven't already):
+   cmd.exe /c npm install
+
+2. Build the project for production:
+   npm run build
+
+3. Start the production server (ensures NODE_ENV is set so Vite dev server is not triggered):
+   set NODE_ENV=production && npm start
+
+4. Open your browser and go to:
+   http://localhost:3000

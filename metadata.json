@@ -1,0 +1,6 @@
+{
+  "name": "RentEase",
+  "description": "Premium Furniture & Appliance Rental Platform offering convenient monthly subscriptions, active rental tracking, maintenance management, and a robust admin inventory dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
